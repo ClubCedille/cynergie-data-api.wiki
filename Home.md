@@ -10,7 +10,7 @@ WIP. Project dedicated to reading data from physical measurements and distribute
 ### Adapters
 
 * [ModBus](adapters/modbus)
-* HTTP-REST(adapters/http)
+* [HTTP-REST](adapters/http)
 * ...
 
 ## Technological choices
