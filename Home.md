@@ -7,10 +7,10 @@ WIP. Project dedicated to reading data from physical measurements and distribute
 * [Global architecture](global_architecture)
 * [Collect](collect)
 
-### Adapters
+### [Adapters](adapters)
 
-* [ModBus](adapters/modbus)
-* [HTTP-REST](adapters/http)
+* [ModBus](adapters_modbus)
+* [HTTP-REST](adapters_http)
 * ...
 
 ## Technological choices
