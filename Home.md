@@ -17,5 +17,5 @@ WIP. Project dedicated to reading data from physical measurements and distribute
 
 * Storage
 * Real-time
-* Data API
-* Catalog API
+* [Data API](data_api)
+* [Catalog API](catalog_api)
