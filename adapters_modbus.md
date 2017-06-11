@@ -1,3 +1,3 @@
 # ModBus adapter
 
-Should be inspired from [https://github.com/gcolajan/modbus-reading](modbus-reading)
+Should be inspired from [modbus-reading](https://github.com/gcolajan/modbus-reading)
